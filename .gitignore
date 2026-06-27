@@ -1,0 +1,12 @@
+# Personal data — never commit these to GitHub
+my_details.txt
+hr_contacts.xlsx
+scheduled_emails.json
+email_preview_*.docx
+send_log_*.txt
+*.pdf
+*.env
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
